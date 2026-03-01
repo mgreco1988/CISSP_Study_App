@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CISSP Practice Questions</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>CISSP Practice Questions</h1>
+      <p>Certified Information Systems Security Professional</p>
+    </header>
+
+    <div class="nav-tabs">
+      <button class="nav-tab active" data-view="home">Domains</button>
+      <button class="nav-tab" data-view="stats">
+        Statistics
+      </button>
+    </div>
+
+    <!-- Home View -->
+    <div id="home-view">
+      <div class="domain-grid">
+        {% for domain in domains %}
+        <div class="domain-card" data-domain-name="{{ domain.name }}" onclick="App.startQuiz({{ domain.id }}, 'domain')">
+          <div class="domain-number">Domain {{ domain.id }}</div>
+          <div class="domain-title">{{ domain.name }}</div>
+          <div class="domain-meta">{{ domain.count }} questions</div>
+          <div class="domain-stats">
+            <span class="stat">Not attempted</span>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+
+      <button class="all-domains-btn" onclick="App.startQuiz(null, 'all')">
+        Practice All Domains (Mixed)
+      </button>
+
+      <button class="all-domains-btn" style="border-color: #ef4444; color: #ef4444;" onclick="App.startQuiz(null, 'review')">
+        Review Incorrect Questions
+        <span class="badge" id="review-badge" style="display: {% if incorrect_count > 0 %}inline-block{% else %}none{% endif %}; background: #ef4444; color: white; font-size: 0.75rem; padding: 2px 8px; border-radius: 10px; margin-left: 8px;">
+          {{ incorrect_count }}
+        </span>
+      </button>
+    </div>
+
+    <!-- Quiz View -->
+    <div id="quiz-view" style="display: none;"></div>
+
+    <!-- Stats View -->
+    <div id="stats-view" style="display: none;"></div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

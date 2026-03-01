@@ -1,0 +1,652 @@
+{
+  "domains": [
+    {
+      "id": 1,
+      "name": "Security and Risk Management",
+      "questions": [
+        {
+          "id": "1-001",
+          "question": "Which of the following is the MOST important consideration when developing an information security policy?",
+          "options": [
+            "Alignment with industry best practices",
+            "Support from senior management",
+            "Compliance with regulations",
+            "Technical implementation details"
+          ],
+          "answer": 1,
+          "explanation": "Senior management support is the most critical factor for a successful security policy. Without executive backing, policies lack enforcement authority and organizational commitment. While best practices, compliance, and technical details matter, they are secondary to having leadership buy-in."
+        },
+        {
+          "id": "1-002",
+          "question": "What is the PRIMARY purpose of a risk assessment?",
+          "options": [
+            "To eliminate all risks to the organization",
+            "To identify, evaluate, and prioritize risks",
+            "To comply with regulatory requirements",
+            "To implement security controls"
+          ],
+          "answer": 1,
+          "explanation": "The primary purpose of a risk assessment is to identify, evaluate, and prioritize risks to organizational assets. It is not possible to eliminate all risks, and while compliance and control implementation are related, they are outcomes of the risk assessment process."
+        },
+        {
+          "id": "1-003",
+          "question": "Which risk response strategy involves sharing the risk with a third party?",
+          "options": [
+            "Risk avoidance",
+            "Risk mitigation",
+            "Risk transference",
+            "Risk acceptance"
+          ],
+          "answer": 2,
+          "explanation": "Risk transference involves shifting the risk to a third party, such as through insurance or outsourcing. Risk avoidance eliminates the activity causing the risk, mitigation reduces the risk, and acceptance acknowledges the risk without action."
+        },
+        {
+          "id": "1-004",
+          "question": "The concept of due diligence in information security is BEST described as:",
+          "options": [
+            "Implementing security controls after an incident",
+            "Ongoing management and monitoring of security practices",
+            "Performing research and understanding risks before taking action",
+            "Following minimum compliance requirements"
+          ],
+          "answer": 2,
+          "explanation": "Due diligence refers to the practice of researching and understanding risks before making decisions. It involves the reasonable steps taken to understand and manage risk. Due care, in contrast, refers to the ongoing management and maintenance of security controls."
+        },
+        {
+          "id": "1-005",
+          "question": "Which of the following is the BEST example of a preventive control?",
+          "options": [
+            "Security audit log",
+            "Intrusion detection system",
+            "Access control list",
+            "Backup system"
+          ],
+          "answer": 2,
+          "explanation": "An access control list (ACL) is a preventive control because it prevents unauthorized access before it occurs. Audit logs are detective controls, IDS is a detective control, and backup systems are corrective/recovery controls."
+        },
+        {
+          "id": "1-006",
+          "question": "What does the term 'residual risk' refer to?",
+          "options": [
+            "The total risk before any controls are applied",
+            "The risk that remains after controls are implemented",
+            "The risk associated with natural disasters",
+            "The risk of internal threats"
+          ],
+          "answer": 1,
+          "explanation": "Residual risk is the risk that remains after security controls have been implemented. It represents the gap between total risk and the risk reduction provided by controls. Organizations must decide whether to accept, transfer, or further mitigate residual risk."
+        },
+        {
+          "id": "1-007",
+          "question": "In a quantitative risk analysis, the Annual Loss Expectancy (ALE) is calculated by:",
+          "options": [
+            "Asset Value × Exposure Factor",
+            "Single Loss Expectancy × Annualized Rate of Occurrence",
+            "Total Risk − Countermeasure Value",
+            "Threat × Vulnerability × Impact"
+          ],
+          "answer": 1,
+          "explanation": "ALE = SLE × ARO. The Single Loss Expectancy (SLE) represents the expected monetary loss each time a risk event occurs, and the Annualized Rate of Occurrence (ARO) represents how often the event is expected per year."
+        },
+        {
+          "id": "1-008",
+          "question": "Which legal system is based on previous judicial decisions and precedents?",
+          "options": [
+            "Civil (code) law",
+            "Common law",
+            "Religious law",
+            "Customary law"
+          ],
+          "answer": 1,
+          "explanation": "Common law is based on judicial precedents and previous court decisions. Civil law is based on written codes and statutes. Religious law is based on religious texts, and customary law is based on cultural customs and traditions."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Asset Security",
+      "questions": [
+        {
+          "id": "2-001",
+          "question": "Which data classification level in a government/military system is used for information that could cause serious damage to national security if disclosed?",
+          "options": [
+            "Confidential",
+            "Secret",
+            "Top Secret",
+            "Unclassified"
+          ],
+          "answer": 1,
+          "explanation": "Secret classification is used for information whose unauthorized disclosure could cause serious damage to national security. Top Secret could cause exceptionally grave damage, Confidential could cause damage, and Unclassified information does not require protection."
+        },
+        {
+          "id": "2-002",
+          "question": "Who is ultimately responsible for the protection of organizational data?",
+          "options": [
+            "Data custodian",
+            "Data owner",
+            "Security administrator",
+            "End user"
+          ],
+          "answer": 1,
+          "explanation": "The data owner (typically a senior manager) is ultimately responsible for the protection and classification of organizational data. The custodian implements controls, the security administrator manages security infrastructure, and end users follow established policies."
+        },
+        {
+          "id": "2-003",
+          "question": "Data remanence refers to:",
+          "options": [
+            "Data that is actively being used",
+            "Residual data remaining on storage media after deletion",
+            "Data stored in temporary files",
+            "Data transmitted across networks"
+          ],
+          "answer": 1,
+          "explanation": "Data remanence is the residual representation of data that remains on storage media even after attempts to remove or erase it. This is why secure disposal methods like degaussing, overwriting, or physical destruction are important for sensitive media."
+        },
+        {
+          "id": "2-004",
+          "question": "Which of the following is the MOST effective method for sanitizing solid-state drives (SSDs)?",
+          "options": [
+            "Degaussing",
+            "Single-pass overwrite",
+            "Cryptographic erasure",
+            "Reformatting"
+          ],
+          "answer": 2,
+          "explanation": "Cryptographic erasure (destroying the encryption keys) is the most effective method for sanitizing SSDs. Degaussing does not work on SSDs (no magnetic media), single-pass overwrite may miss data in wear-leveling areas, and reformatting does not securely remove data."
+        },
+        {
+          "id": "2-005",
+          "question": "The primary purpose of data classification is to:",
+          "options": [
+            "Encrypt all organizational data",
+            "Determine the level of protection data requires",
+            "Comply with all international regulations",
+            "Prevent all unauthorized access"
+          ],
+          "answer": 1,
+          "explanation": "Data classification's primary purpose is to determine the appropriate level of protection for data based on its sensitivity and value. This allows organizations to allocate security resources proportionally rather than applying maximum security to all data."
+        },
+        {
+          "id": "2-006",
+          "question": "Which role is responsible for implementing and maintaining security controls for data?",
+          "options": [
+            "Data owner",
+            "Data custodian",
+            "Data processor",
+            "Data controller"
+          ],
+          "answer": 1,
+          "explanation": "The data custodian is responsible for the day-to-day implementation and maintenance of security controls that protect data. The data owner defines the classification and policies, while the custodian carries out the technical implementation."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Security Architecture and Engineering",
+      "questions": [
+        {
+          "id": "3-001",
+          "question": "The Bell-LaPadula model is primarily concerned with protecting:",
+          "options": [
+            "Data integrity",
+            "Data confidentiality",
+            "Data availability",
+            "Data authenticity"
+          ],
+          "answer": 1,
+          "explanation": "The Bell-LaPadula model focuses on data confidentiality. It uses the 'no read up, no write down' principle (Simple Security Property and *-Property) to prevent unauthorized disclosure of classified information."
+        },
+        {
+          "id": "3-002",
+          "question": "Which security model uses a lattice-based approach with the rules 'no read up' and 'no write down'?",
+          "options": [
+            "Biba Integrity Model",
+            "Bell-LaPadula Model",
+            "Clark-Wilson Model",
+            "Brewer-Nash Model"
+          ],
+          "answer": 1,
+          "explanation": "The Bell-LaPadula Model uses a lattice structure with the Simple Security Property (no read up) and *-Property (no write down) to enforce confidentiality. Biba addresses integrity with opposite rules, Clark-Wilson uses well-formed transactions, and Brewer-Nash addresses conflicts of interest."
+        },
+        {
+          "id": "3-003",
+          "question": "What is the primary purpose of a Trusted Platform Module (TPM)?",
+          "options": [
+            "Network traffic encryption",
+            "Hardware-based cryptographic key storage and platform integrity",
+            "Intrusion detection",
+            "Access control enforcement"
+          ],
+          "answer": 1,
+          "explanation": "A TPM is a hardware chip that provides secure storage for cryptographic keys and ensures platform integrity through measurements of the boot process. It is used for disk encryption (BitLocker), secure boot, and hardware-based authentication."
+        },
+        {
+          "id": "3-004",
+          "question": "In the context of security architecture, what does 'defense in depth' mean?",
+          "options": [
+            "Using the strongest single security control available",
+            "Implementing multiple layers of security controls",
+            "Focusing security resources on the network perimeter",
+            "Encrypting all data at rest and in transit"
+          ],
+          "answer": 1,
+          "explanation": "Defense in depth is a strategy that employs multiple layers of security controls throughout an information system. If one layer fails, others continue to provide protection. This approach avoids reliance on any single security mechanism."
+        },
+        {
+          "id": "3-005",
+          "question": "Which of the following cryptographic attacks attempts to find two different inputs that produce the same hash output?",
+          "options": [
+            "Brute force attack",
+            "Birthday attack",
+            "Rainbow table attack",
+            "Known plaintext attack"
+          ],
+          "answer": 1,
+          "explanation": "A birthday attack exploits the mathematics behind the birthday problem to find collisions in hash functions — two different inputs that produce the same hash value. It is significantly faster than brute force for finding collisions."
+        },
+        {
+          "id": "3-006",
+          "question": "What is the key difference between symmetric and asymmetric encryption?",
+          "options": [
+            "Symmetric is slower than asymmetric",
+            "Symmetric uses one key; asymmetric uses a key pair",
+            "Asymmetric cannot be used for digital signatures",
+            "Symmetric encryption is more secure"
+          ],
+          "answer": 1,
+          "explanation": "Symmetric encryption uses a single shared key for both encryption and decryption, while asymmetric encryption uses a mathematically related key pair (public and private). Symmetric is actually faster, and asymmetric is commonly used for digital signatures."
+        },
+        {
+          "id": "3-007",
+          "question": "The Biba Integrity Model's primary axiom states:",
+          "options": [
+            "No read up, no write down",
+            "No write up, no read down",
+            "Subjects can read and write at any level",
+            "All data must be encrypted"
+          ],
+          "answer": 1,
+          "explanation": "The Biba model focuses on integrity and uses the rules 'no write up' (a lower integrity subject cannot write to a higher integrity object) and 'no read down' (a higher integrity subject should not read from a lower integrity object). These are the inverse of Bell-LaPadula."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Communication and Network Security",
+      "questions": [
+        {
+          "id": "4-001",
+          "question": "At which layer of the OSI model does a firewall that performs stateful inspection primarily operate?",
+          "options": [
+            "Layer 2 - Data Link",
+            "Layer 3 - Network and Layer 4 - Transport",
+            "Layer 5 - Session",
+            "Layer 7 - Application"
+          ],
+          "answer": 1,
+          "explanation": "Stateful inspection firewalls primarily operate at Layer 3 (Network) and Layer 4 (Transport) of the OSI model. They track the state of network connections and make filtering decisions based on the context of the traffic, not just individual packets."
+        },
+        {
+          "id": "4-002",
+          "question": "Which protocol provides secure communication by creating an encrypted tunnel at the network layer?",
+          "options": [
+            "SSL/TLS",
+            "IPSec",
+            "SSH",
+            "HTTPS"
+          ],
+          "answer": 1,
+          "explanation": "IPSec operates at the network layer (Layer 3) and provides secure communication by encrypting and authenticating IP packets. SSL/TLS operates at layers 5-6, SSH at the application layer, and HTTPS uses TLS at the transport layer."
+        },
+        {
+          "id": "4-003",
+          "question": "What is the primary difference between a hub and a switch?",
+          "options": [
+            "A hub is faster than a switch",
+            "A switch forwards traffic only to the intended destination port",
+            "A hub provides encryption capabilities",
+            "A switch operates at Layer 3"
+          ],
+          "answer": 1,
+          "explanation": "A switch forwards traffic only to the specific port where the destination device is connected (using MAC addresses), while a hub broadcasts all traffic to all ports. This makes switches more efficient and more secure than hubs."
+        },
+        {
+          "id": "4-004",
+          "question": "A VLAN (Virtual Local Area Network) provides security primarily by:",
+          "options": [
+            "Encrypting all network traffic",
+            "Logically segmenting the network into separate broadcast domains",
+            "Filtering traffic based on application content",
+            "Providing intrusion detection capabilities"
+          ],
+          "answer": 1,
+          "explanation": "VLANs provide security by logically segmenting a physical network into separate broadcast domains. This limits the scope of broadcast traffic and can restrict communication between different segments, reducing the attack surface."
+        },
+        {
+          "id": "4-005",
+          "question": "Which type of DNS attack involves redirecting DNS queries to a malicious server?",
+          "options": [
+            "DNS amplification",
+            "DNS poisoning (cache poisoning)",
+            "DNS tunneling",
+            "DNS zone transfer"
+          ],
+          "answer": 1,
+          "explanation": "DNS poisoning (cache poisoning) involves injecting fraudulent DNS records into a DNS resolver's cache, causing it to return incorrect IP addresses and redirect users to malicious servers. DNS amplification is a DDoS technique, tunneling hides data in DNS, and zone transfers copy DNS records."
+        },
+        {
+          "id": "4-006",
+          "question": "What is the purpose of Network Address Translation (NAT)?",
+          "options": [
+            "To encrypt network traffic",
+            "To translate private IP addresses to public IP addresses",
+            "To detect network intrusions",
+            "To balance network load"
+          ],
+          "answer": 1,
+          "explanation": "NAT translates private (internal) IP addresses to public (external) IP addresses, allowing multiple devices on a private network to share a single public IP address. It also provides a degree of security by hiding internal network addresses."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Identity and Access Management (IAM)",
+      "questions": [
+        {
+          "id": "5-001",
+          "question": "Which access control model assigns permissions based on the user's role within the organization?",
+          "options": [
+            "Discretionary Access Control (DAC)",
+            "Role-Based Access Control (RBAC)",
+            "Mandatory Access Control (MAC)",
+            "Rule-Based Access Control"
+          ],
+          "answer": 1,
+          "explanation": "RBAC assigns permissions based on organizational roles rather than individual identity. Users are assigned to roles, and roles are granted permissions. This simplifies administration and follows the principle of least privilege."
+        },
+        {
+          "id": "5-002",
+          "question": "Multi-factor authentication requires at least two of which categories?",
+          "options": [
+            "Two different passwords",
+            "Something you know, something you have, or something you are",
+            "A username and a password",
+            "A smart card and a token"
+          ],
+          "answer": 1,
+          "explanation": "Multi-factor authentication requires at least two different categories: something you know (password/PIN), something you have (token/smart card), or something you are (biometrics). Using two items from the same category (e.g., two passwords) is not multi-factor."
+        },
+        {
+          "id": "5-003",
+          "question": "What is the primary purpose of Single Sign-On (SSO)?",
+          "options": [
+            "To increase password complexity requirements",
+            "To allow users to authenticate once and access multiple systems",
+            "To encrypt all authentication traffic",
+            "To implement multi-factor authentication"
+          ],
+          "answer": 1,
+          "explanation": "SSO allows users to authenticate once and gain access to multiple systems or applications without re-entering credentials. This improves user experience and can improve security by reducing the number of passwords users need to manage."
+        },
+        {
+          "id": "5-004",
+          "question": "In a Mandatory Access Control (MAC) system, access decisions are based on:",
+          "options": [
+            "User preference and discretion",
+            "Security labels and clearance levels",
+            "Group membership only",
+            "Time of day restrictions"
+          ],
+          "answer": 1,
+          "explanation": "MAC systems base access decisions on security labels (assigned to objects) and clearance levels (assigned to subjects). Access is controlled by the system based on these classifications, not by individual user discretion."
+        },
+        {
+          "id": "5-005",
+          "question": "The Kerberos authentication protocol uses which of the following to provide authentication?",
+          "options": [
+            "Public key certificates",
+            "Tickets and a trusted third-party Key Distribution Center",
+            "Shared passwords stored in a database",
+            "Biometric verification"
+          ],
+          "answer": 1,
+          "explanation": "Kerberos uses a ticket-based system with a trusted third-party Key Distribution Center (KDC). The KDC issues Ticket Granting Tickets (TGTs) and service tickets to authenticate users and grant access to network services."
+        },
+        {
+          "id": "5-006",
+          "question": "What is the principle of least privilege?",
+          "options": [
+            "Users should have the maximum access needed for efficiency",
+            "Users should only have the minimum access necessary to perform their duties",
+            "Privileged accounts should be shared among administrators",
+            "All users should have equal access levels"
+          ],
+          "answer": 1,
+          "explanation": "The principle of least privilege states that users should be granted only the minimum level of access and permissions necessary to perform their job functions. This limits the potential damage from accidents, errors, or unauthorized use."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Security Assessment and Testing",
+      "questions": [
+        {
+          "id": "6-001",
+          "question": "What is the primary difference between a vulnerability assessment and a penetration test?",
+          "options": [
+            "Vulnerability assessments are automated; penetration tests are manual",
+            "Vulnerability assessments identify weaknesses; penetration tests actively exploit them",
+            "Penetration tests are performed internally only",
+            "Vulnerability assessments are more expensive"
+          ],
+          "answer": 1,
+          "explanation": "A vulnerability assessment identifies and catalogs security weaknesses, while a penetration test goes further by actively attempting to exploit those vulnerabilities to determine their real-world impact. Both can use automated and manual techniques."
+        },
+        {
+          "id": "6-002",
+          "question": "Which type of penetration test provides the tester with no prior knowledge of the target environment?",
+          "options": [
+            "White box",
+            "Black box",
+            "Gray box",
+            "Crystal box"
+          ],
+          "answer": 1,
+          "explanation": "Black box testing (also called zero-knowledge testing) provides the tester with no prior knowledge of the target environment. White box provides full knowledge, gray box provides partial knowledge, and crystal box is another term for white box."
+        },
+        {
+          "id": "6-003",
+          "question": "What is the purpose of a security audit?",
+          "options": [
+            "To exploit vulnerabilities in the system",
+            "To systematically evaluate security controls against a set of standards",
+            "To install security patches",
+            "To train employees on security awareness"
+          ],
+          "answer": 1,
+          "explanation": "A security audit systematically evaluates an organization's security controls, policies, and procedures against established standards, regulations, or benchmarks. It provides assurance that controls are functioning as intended."
+        },
+        {
+          "id": "6-004",
+          "question": "Log analysis is an example of which type of security assessment?",
+          "options": [
+            "Penetration testing",
+            "Continuous monitoring",
+            "Social engineering",
+            "Physical security testing"
+          ],
+          "answer": 1,
+          "explanation": "Log analysis is a key component of continuous monitoring. It involves reviewing system, application, and security logs to detect anomalies, policy violations, and potential security incidents on an ongoing basis."
+        },
+        {
+          "id": "6-005",
+          "question": "Which of the following is a common framework used for security control assessment?",
+          "options": [
+            "Agile methodology",
+            "NIST SP 800-53",
+            "Waterfall model",
+            "DevOps pipeline"
+          ],
+          "answer": 1,
+          "explanation": "NIST SP 800-53 provides a comprehensive catalog of security and privacy controls and is widely used as a framework for assessing security controls in federal information systems and organizations."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Security Operations",
+      "questions": [
+        {
+          "id": "7-001",
+          "question": "The first step in the incident response process is:",
+          "options": [
+            "Containment",
+            "Preparation",
+            "Eradication",
+            "Detection and Analysis"
+          ],
+          "answer": 1,
+          "explanation": "Preparation is the first phase of incident response. It includes establishing the incident response team, creating procedures, setting up tools and communications, and conducting training. The phases are: Preparation → Detection → Containment → Eradication → Recovery → Lessons Learned."
+        },
+        {
+          "id": "7-002",
+          "question": "What is the primary purpose of chain of custody in digital forensics?",
+          "options": [
+            "To encrypt digital evidence",
+            "To document who handled evidence and when to maintain its integrity",
+            "To create backup copies of evidence",
+            "To classify the sensitivity of evidence"
+          ],
+          "answer": 1,
+          "explanation": "Chain of custody documents every person who handled evidence, the dates/times, and what was done with it. This ensures evidence integrity and admissibility in legal proceedings by proving it was not tampered with."
+        },
+        {
+          "id": "7-003",
+          "question": "Which of the following BEST describes a Security Information and Event Management (SIEM) system?",
+          "options": [
+            "A firewall that blocks malicious traffic",
+            "A system that collects, correlates, and analyzes security event data from multiple sources",
+            "An antivirus solution for endpoints",
+            "A backup and recovery system"
+          ],
+          "answer": 1,
+          "explanation": "A SIEM system aggregates and correlates log and event data from multiple sources across the network, providing real-time analysis, alerting, and reporting for security monitoring and incident detection."
+        },
+        {
+          "id": "7-004",
+          "question": "What type of backup captures only data that has changed since the last full backup?",
+          "options": [
+            "Incremental backup",
+            "Differential backup",
+            "Full backup",
+            "Mirror backup"
+          ],
+          "answer": 1,
+          "explanation": "A differential backup captures all data that has changed since the last full backup. An incremental backup captures only data changed since the last backup of any type. Differential backups grow larger over time but require only two sets to restore."
+        },
+        {
+          "id": "7-005",
+          "question": "The concept of separation of duties is designed to prevent:",
+          "options": [
+            "External cyber attacks",
+            "Fraud and errors by requiring multiple people to complete critical tasks",
+            "Physical security breaches",
+            "Network intrusions"
+          ],
+          "answer": 1,
+          "explanation": "Separation of duties divides critical tasks among multiple individuals so that no single person has complete control over a process. This prevents fraud, errors, and abuse of privilege by requiring collusion between multiple parties."
+        },
+        {
+          "id": "7-006",
+          "question": "What is the purpose of a honeypot in security operations?",
+          "options": [
+            "To store encrypted passwords",
+            "To attract and monitor attackers in a controlled environment",
+            "To distribute security patches",
+            "To filter spam email"
+          ],
+          "answer": 1,
+          "explanation": "A honeypot is a decoy system designed to attract attackers and monitor their activities. It helps organizations understand attack techniques, detect intrusions, and divert attackers from production systems."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Software Development Security",
+      "questions": [
+        {
+          "id": "8-001",
+          "question": "Which of the following is the BEST practice for secure software development?",
+          "options": [
+            "Adding security testing only at the end of development",
+            "Integrating security throughout the Software Development Life Cycle (SDLC)",
+            "Relying solely on firewalls to protect applications",
+            "Performing code review only for critical modules"
+          ],
+          "answer": 1,
+          "explanation": "Security should be integrated throughout the entire SDLC, from requirements gathering through deployment and maintenance. This 'shift left' approach catches vulnerabilities early when they are less expensive to fix."
+        },
+        {
+          "id": "8-002",
+          "question": "SQL injection attacks exploit vulnerabilities in:",
+          "options": [
+            "Network protocols",
+            "Input validation of database queries",
+            "Operating system kernels",
+            "Encryption algorithms"
+          ],
+          "answer": 1,
+          "explanation": "SQL injection attacks exploit inadequate input validation in applications that construct database queries using user input. Attackers inject malicious SQL code to access, modify, or delete data. Parameterized queries and input validation are key defenses."
+        },
+        {
+          "id": "8-003",
+          "question": "What is a buffer overflow attack?",
+          "options": [
+            "Flooding a network with excessive traffic",
+            "Writing data beyond the allocated memory buffer to execute arbitrary code",
+            "Overloading a database with queries",
+            "Filling disk storage to cause system failure"
+          ],
+          "answer": 1,
+          "explanation": "A buffer overflow occurs when a program writes data beyond the boundaries of allocated memory buffers. This can overwrite adjacent memory, potentially allowing attackers to execute arbitrary code or crash the system."
+        },
+        {
+          "id": "8-004",
+          "question": "Which OWASP Top 10 category addresses the risk of using components with known vulnerabilities?",
+          "options": [
+            "Injection",
+            "Vulnerable and Outdated Components",
+            "Broken Authentication",
+            "Cross-Site Scripting"
+          ],
+          "answer": 1,
+          "explanation": "OWASP identifies 'Vulnerable and Outdated Components' as a top risk. Using libraries, frameworks, or software modules with known vulnerabilities can compromise the entire application. Regular patching and dependency management are essential."
+        },
+        {
+          "id": "8-005",
+          "question": "Cross-Site Scripting (XSS) attacks allow an attacker to:",
+          "options": [
+            "Access the server's file system directly",
+            "Inject malicious scripts into web pages viewed by other users",
+            "Bypass network firewalls",
+            "Decrypt encrypted communications"
+          ],
+          "answer": 1,
+          "explanation": "XSS attacks inject malicious client-side scripts into web pages that are then executed in other users' browsers. This can steal session cookies, redirect users, or perform actions on behalf of the victim. Output encoding and input validation are key defenses."
+        },
+        {
+          "id": "8-006",
+          "question": "What is the purpose of code signing?",
+          "options": [
+            "To encrypt source code",
+            "To verify the authenticity and integrity of software",
+            "To obfuscate code from reverse engineering",
+            "To compress code for faster distribution"
+          ],
+          "answer": 1,
+          "explanation": "Code signing uses digital signatures to verify that software has not been tampered with and comes from a trusted source. It provides assurance of both authenticity (who created it) and integrity (it hasn't been modified)."
+        }
+      ]
+    }
+  ]
+}
